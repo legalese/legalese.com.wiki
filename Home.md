@@ -1,5 +1,15 @@
 Welcome to the legalese-io.github.io wiki!
 
-This is an experiment to see how the Wiki copes with abuse.
+# Our Vision / Mission
 
-If it is too open, abuse might force us to retreat to a change-managed, version-controlled alternative within the repository itself.
+# Milestones
+
+# Calendar of Events for Contributors
+
+# How We Communicate
+
+# What we're working on right now
+
+# About Us
+
+# Products
