@@ -2,6 +2,8 @@
 
 Hello! The Contributor License Agreement for Legalese has been shamelessly cribbed from [CLAHub](www.clahub.com). We require all contributors to sign this Agreement for us when you want to submit a pull request.
 
+Our version is hosted here: [Legalese's CLAHub](https://legalese-clahub.herokuapp.com)
+
 CLAHub is a tool for easy integration of CLAs into opensource projects on Github. Whenever a contributor submits a pull request for our project, CLAHub performs a check on the user's signatory status. If the user has not signed our CLA, it inserts an alert at the confirmation page of the pull request to remind the user to sign the CLA at the link provided, or else the pull request will not be submitted.
 
 The owner has included very helpful instructions to deploy our own copy of CLAHub independent of his version hosted at the above URL.
