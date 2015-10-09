@@ -28,41 +28,35 @@ Create a package.json file and gruntfile.js file in the root directory of the un
 
 What goes inside package.json:
 
-`{
-  "name": "my-project-name",
-  "version": "0.1.0",
-  "devDependencies": {
-    "grunt": "~0.4.5",
-  }
-}`
+    {
+      "name": "my-project-name",
+      "version": "0.1.0",
+      "devDependencies": {
+      "grunt": "~0.4.5",
+      }
+    }
 
 This is a list of dependencies your grunt has.
 
 What goes inside gruntfile.js:
 
-`module.exports = function(grunt) {
+    module.exports = function(grunt) {
 
-  grunt.initConfig({
-    pkg: grunt.file.readJSON('package.json'),
-    concat: {
-      options: {
-        separator: ''
-      },
-      dist: {
-          src: ['**/*.json'],
-        dest: 'concatenated.json'
-      }
-	    
-    },
-      
-  });
-
-		   grunt.loadNpmTasks('grunt-contrib-concat');
-		   
-
-    grunt.registerTask('default', ['concat',]);
-
-};`
+       grunt.initConfig({
+         pkg: grunt.file.readJSON('package.json'),
+         concat: {
+           options: {
+           separator: ''
+         },
+         dist: {
+            src: ['**/*.json'],
+         dest: 'concatenated.json'
+         }	    
+         },  
+      });
+	   grunt.loadNpmTasks('grunt-contrib-concat');
+           grunt.registerTask('default', ['concat',]);
+    };
 
 This is the instruction manual for grunt when it runs.
 
@@ -95,8 +89,8 @@ This file is finally valid JSON. The call to `$.getJSON` in `<script>` will be a
 
 The regexp in
 
-`var url = value.match(/<(?!@)(.*?)>/)[1];
-var itt = url.replace("|", "/");`
+    var url = value.match(/<(?!@)(.*?)>/)[1];
+    var itt = url.replace("|", "/");
 
 search for all strings beginning with < and not followed by @, and ending with >. It then returns the characters between < and >. The exclusion of @ occurs because username tags start with <@ and are returned if this condition is not included. For some reason some URLs in the JSON also occur with |, and these also need to be replaced.
 
