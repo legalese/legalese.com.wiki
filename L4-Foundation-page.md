@@ -1,0 +1,1 @@
+Proposal: The Mascot is the Tardigrade.  To emphasize that we are building something industrial-strength for the real world.
